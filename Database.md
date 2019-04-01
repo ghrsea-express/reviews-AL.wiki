@@ -1,0 +1,33 @@
+# Setup
+DBMS: MySQL <br>
+
+## File structure
+### Root directory:
+* knexfile.js - knex config file 
+
+### Database directory:
+**Migrations**
+* Knex schemas defined for users, products & reviews table
+
+**SeedFunctions**
+* Contains .json files with data from [faker.js schema maker](https://json-schema-faker.js.org/#gist/f4ad1818735f0d0babdc1f12b92013f1)
+* Contains helper functions to generate random numbers for reviews table e.g. ratings, date, foreign ids
+
+**Seeds**
+* contains functions to seed database with fake data
+
+## Migration & Seeding
+### Migration
+* To create files in this directory, run the following code:
+```
+npm run knex migrate:make <table_name> //e.g. npm run knex migrate:make users
+// Note: Sequence matters, read next bullet point
+```
+* Reviews table have foreign ids in users & products table so it needs to be created last
+
+### Seeding 
+* To create files in this directory, run the following code:
+```
+npm run knex seed:make <table_name> //e.g. npm run knex seed:make addUsers
+// Note: Sequence matters - rename file as required e.g. 
+```
