@@ -40,7 +40,7 @@ DBMS: MySQL <br>
 * contains functions to seed database with fake data
 
 ## Migration & Seeding
-### Migration
+**Migration**
 * To create files in this directory, run the following code:
 ```
 npm run knex migrate:make <table_name> //e.g. npm run knex migrate:make users
@@ -48,7 +48,7 @@ npm run knex migrate:make <table_name> //e.g. npm run knex migrate:make users
 ```
 * Reviews table have foreign ids in users & products table so it needs to be created last
 
-### Seeding 
+**Seeding**
 * To create files in this directory, run the following code:
 ```
 npm run knex seed:make <table_name> //e.g. npm run knex seed:make addUsers
