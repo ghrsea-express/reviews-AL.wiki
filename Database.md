@@ -12,7 +12,7 @@ DBMS: MySQL <br>
 **SeedFunctions**
 * Contains .json files with data from [faker.js schema maker](https://json-schema-faker.js.org/#gist/f4ad1818735f0d0babdc1f12b92013f1) 
 ```
-//Sample input for generating 1000 fake reviews (
+// Sample input for generating 1000 fake reviews (title, text_body & store_name only)
 {
   "type": "array",
   "minItems": 1000,
@@ -52,5 +52,14 @@ npm run knex migrate:make <table_name> //e.g. npm run knex migrate:make users
 * To create files in this directory, run the following code:
 ```
 npm run knex seed:make <table_name> //e.g. npm run knex seed:make addUsers
-// Note: Sequence matters - rename file as required e.g. 
+// Note: Sequence matters - rename file as required 
+```
+## Seed Database
+* Load schema.sql
+```
+mysql -u root < database/schema.sql
+```
+* Run seed files
+```
+npm run knex seed:run
 ```
