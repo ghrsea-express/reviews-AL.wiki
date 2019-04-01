@@ -10,7 +10,30 @@ DBMS: MySQL <br>
 * Knex schemas defined for users, products & reviews table
 
 **SeedFunctions**
-* Contains .json files with data from [faker.js schema maker](https://json-schema-faker.js.org/#gist/f4ad1818735f0d0babdc1f12b92013f1)
+* Contains .json files with data from [faker.js schema maker](https://json-schema-faker.js.org/#gist/f4ad1818735f0d0babdc1f12b92013f1) 
+```
+//Sample input for generating 1000 fake reviews (
+{
+  "type": "array",
+  "minItems": 1000,
+  "maxItems": 1000,
+  "items": {
+    "title": {
+      "type": "string",
+      "faker": "lorem.words"
+    },
+    "text_body": {
+      "type": "string",
+      "faker": "lorem.paragraph"
+    },
+    "store_name": {
+      "type": "string",
+      "faker": "company.companyName"
+    }
+    
+  }
+}
+```
 * Contains helper functions to generate random numbers for reviews table e.g. ratings, date, foreign ids
 
 **Seeds**
