@@ -55,7 +55,11 @@ npm run knex seed:make <table_name> //e.g. npm run knex seed:make addUsers
 // Note: Sequence matters - rename file as required 
 ```
 ## Seed Database
-* Load schema.sql
+* Load schema from migration files
+```
+npm run knex migrate:latest
+```
+* Load schema.sql (if not using migration schema)
 ```
 mysql -u root < database/schema.sql
 ```
