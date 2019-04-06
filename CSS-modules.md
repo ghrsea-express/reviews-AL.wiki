@@ -8,5 +8,5 @@ Remove reliance on CSS stylesheet from `dist` & use CSS modules to prevent style
 5) Add import statement for styles in App.jsx
 
 ## Helpful resources
-https://github.com/css-modules/css-modules
-https://css-tricks.com/css-modules-part-3-react/
+- https://github.com/css-modules/css-modules
+- https://css-tricks.com/css-modules-part-3-react/
