@@ -30,13 +30,17 @@ The subcomponents are divided into `SummaryStats` and `SummaryChart`
 - optimize for small screens
 
 
+***
+
 ## Top positive review vs Top critical review
 ![top positive & critical review](https://gdurl.com/Yu1L)
 - On original Google Express page, it is unclear how the top positive and critical review is being chosen
 - It is assumed that there is helpfulness rating in the background (might be chosen by vendor or perhaps there's a 'like' button for each review on original site)
 - A helpful_score field is created in the database and top positive & critical reviews are selected based on this criteria
 - If this assumption is wrong, we have to update sort criteria for initial get request to import all reviews 
-- User can click on 'show all xx positive/critical reviews' to selectively render those reviews in the feed
+- User can click on 'see all xx positive/critical reviews' to selectively render those reviews in the feed
+
+***
 
 ## Reviews Feed
 ![top positive & critical review](https://gdurl.com/AfEY)
@@ -44,6 +48,9 @@ The subcomponents are divided into `SummaryStats` and `SummaryChart`
 - Assumption is consistent with top reviews section, it is sorted based on the 'helpful_score'
 - If this assumption is wrong, we have to update sort criteria for initial get request to import all reviews (as above)
 - This section will render different views if user decides to click 'total number of reviews' in the Reviews Summary section or for all positive/critical reviews in the 'Top Reviews' section
+
+
+***
 
 ### Improvement opportunities:
 - Paginify reviews to render max of 10 per page 
