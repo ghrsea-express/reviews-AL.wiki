@@ -1,8 +1,6 @@
-# Welcome! 
 Information on the various components within this repo is documented in this section.
 Check out other wiki pages for information on database setup etc
 
-# Key Components
 ## Reviews Summary
 This section summarizes the following properties:
 - Average rating 
